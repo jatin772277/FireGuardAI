@@ -162,13 +162,12 @@ FireGuardAI/
 
 # 📸 Application Screenshots
 
-Place screenshots inside:
+Placed screenshots inside:
 
 ```
 assets/screenshots/
 ```
-
-Suggested screenshots:
+Uploaded screenshots:
 
 * Home Page
 * Prediction Page
@@ -225,28 +224,11 @@ The application includes visualization of:
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/FireGuardAI.git
+git clone https://github.com/jatin772277/FireGuardAI.git
 ```
-
-Move into the project
-
-```bash
-cd FireGuardAI
 ```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
+Live Link: (https://fire-guard-ai.onrender.com/)
 ```
-
-Run the application
-
-```bash
-streamlit run app.py
-```
-
----
 
 # 📊 Future Improvements
 
