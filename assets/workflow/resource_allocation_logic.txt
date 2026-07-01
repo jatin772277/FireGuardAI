@@ -1,0 +1,27 @@
+                 RESOURCE ALLOCATION WORKFLOW
+
+
+               Predicted Wildfire Risk
+                         │
+                         ▼
+                Resource Requirement
+                         │
+                         ▼
+            Available Resource Check
+                         │
+              ┌──────────┴──────────┐
+              │                     │
+              ▼                     ▼
+       Sufficient              Insufficient
+              │                     │
+              ▼                     ▼
+     Allocate Directly     Resource Substitution
+                                    │
+                                    ▼
+                         Priority-Based Allocation
+                                    │
+                                    ▼
+                         Generate Safety Advice
+                                    │
+                                    ▼
+                         Decision Support Report

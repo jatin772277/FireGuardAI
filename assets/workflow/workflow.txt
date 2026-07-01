@@ -1,0 +1,60 @@
+                           FIREGUARD AI WORKFLOW
+
+        ┌─────────────────────────────┐
+        │     NASA FIRMS Dataset      │
+        │ (Fire, Weather, Terrain)    │
+        └──────────────┬──────────────┘
+                       │
+                       ▼
+        ┌─────────────────────────────┐
+        │      Data Preprocessing     │
+        │ • Missing Value Handling    │
+        │ • Feature Cleaning          │
+        │ • Data Transformation       │
+        └──────────────┬──────────────┘
+                       │
+                       ▼
+        ┌─────────────────────────────┐
+        │     Feature Engineering     │
+        │ • Dryness Index             │
+        │ • Weather Features          │
+        │ • Fire History Features     │
+        │ • Terrain Features          │
+        └──────────────┬──────────────┘
+                       │
+             ┌─────────┴─────────┐
+             ▼                   ▼
+ ┌────────────────────┐   ┌────────────────────┐
+ │ Fire Classification│   │ Burn Area          │
+ │     XGBoost         │   │ Prediction         │
+ │   (Fire / No Fire)  │   │ XGBoost Regressor  │
+ └─────────┬───────────┘   └─────────┬──────────┘
+           │                         │
+           └───────────┬─────────────┘
+                       ▼
+        ┌─────────────────────────────┐
+        │      Risk Assessment        │
+        │ • No Fire                   │
+        │ • Low                       │
+        │ • Moderate                  │
+        │ • High                      │
+        │ • Extreme                   │
+        └──────────────┬──────────────┘
+                       │
+                       ▼
+        ┌─────────────────────────────┐
+        │   Decision Support System   │
+        │ • Resource Allocation       │
+        │ • Resource Substitution     │
+        │ • Safety Recommendations    │
+        │ • Action Plan Generation    │
+        └──────────────┬──────────────┘
+                       │
+                       ▼
+        ┌─────────────────────────────┐
+        │    Streamlit Dashboard      │
+        │ • Prediction                │
+        │ • Visualization             │
+        │ • Resource Allocation       │
+        │ • Decision Support          │
+        └─────────────────────────────┘

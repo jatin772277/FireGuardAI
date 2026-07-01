@@ -1,0 +1,23 @@
+           USER INPUT FEATURES
+                   │
+                   ▼
+      Feature Engineering Module
+                   │
+                   ▼
+      Fire Classification Model
+                   │
+          Fire Probability
+                   │
+                   ▼
+      Burn Area Regression Model
+                   │
+     Predicted Burned Pixels
+                   │
+                   ▼
+          Risk Classification
+                   │
+                   ▼
+        Decision Support Module
+                   │
+                   ▼
+     Resource Allocation Report

@@ -1,0 +1,54 @@
+                    FIREGUARD AI SYSTEM ARCHITECTURE
+
+
+                  ┌────────────────────────┐
+                  │     Input Dataset      │
+                  │  NASA FIRMS + Weather  │
+                  └──────────┬─────────────┘
+                             │
+                             ▼
+                  ┌────────────────────────┐
+                  │  Data Preprocessing    │
+                  │  Cleaning & Validation │
+                  └──────────┬─────────────┘
+                             │
+                             ▼
+                  ┌────────────────────────┐
+                  │ Feature Engineering    │
+                  │ 28 Engineered Features │
+                  └──────────┬─────────────┘
+                             │
+              ┌──────────────┴──────────────┐
+              ▼                             ▼
+     ┌─────────────────┐           ┌─────────────────┐
+     │ Classification  │           │ Regression      │
+     │ XGBoost Model   │           │ XGBoost Model   │
+     └────────┬────────┘           └────────┬────────┘
+              │                             │
+              └──────────────┬──────────────┘
+                             ▼
+                  ┌────────────────────────┐
+                  │ Prediction Pipeline    │
+                  │ Probability + Burned   │
+                  │ Pixels Prediction      │
+                  └──────────┬─────────────┘
+                             │
+                             ▼
+                  ┌────────────────────────┐
+                  │ Risk Assessment Module │
+                  │ Five Risk Categories   │
+                  └──────────┬─────────────┘
+                             │
+                             ▼
+                  ┌────────────────────────┐
+                  │ Decision Support       │
+                  │ Resource Allocation    │
+                  │ Action Planning        │
+                  │ Resource Substitution  │
+                  └──────────┬─────────────┘
+                             │
+                             ▼
+                  ┌────────────────────────┐
+                  │ Streamlit Dashboard    │
+                  │ User Interaction Layer │
+                  └────────────────────────┘

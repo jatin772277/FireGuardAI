@@ -1,0 +1,2 @@
+zone_lat,zone_lon,fire_count,avg_frp,max_frp,avg_brightness,burned_pixels,elevation,vegetation,slope,temperature,precipitation,wind_speed,relative_humidity,month_num,prev_fire_count,prev_avg_frp,prev_burned_pixels,Fire Probability,Fire Occurrence,Predicted Burned Pixels,Risk
+12.5,77.5,5,26,40,320,80,520,0.74,8,33,2,6,45,5,3,24,55,0.003973266,0,0.0,No Fire

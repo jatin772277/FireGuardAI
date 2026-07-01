@@ -1,0 +1,3 @@
+Task,Model,Primary Metric,Score
+Regression,XGBoost,R²,0.6794
+Classification,XGBoost,F1,0.7064
